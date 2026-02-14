@@ -135,9 +135,10 @@ See `requirements.txt` for complete list.
 
 This project is open source and available under the MIT License.
 
-## 👨‍💻 Author
+## References
+Aman Kharwal. *Building a Predictive Keyboard Model with PyTorch*.  
+Available at: https://amanxai.com/2025/05/13/building-a-predictive-keyboard-model-with-pytorch/
 
-Created for ML Model Development Project - Semester 5
 
 ## 🤝 Contributing
 
