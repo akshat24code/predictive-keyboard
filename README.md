@@ -106,28 +106,6 @@ python demo.py
 
 See `requirements.txt` for complete list.
 
-## 🌐 Deployment on Streamlit Cloud
-
-### Step 1: Push to GitHub
-```bash
-git add .
-git commit -m "Initial commit: Predictive Keyboard Model"
-git push origin main
-```
-
-### Step 2: Deploy on Streamlit Cloud
-1. Go to [streamlit.io/cloud](https://streamlit.io/cloud)
-2. Click "New app"
-3. Select your GitHub repository
-4. Select the branch: `main`
-5. Select the file: `web_app.py`
-6. Click "Deploy"
-
-### Step 3: Configure Secrets (if needed)
-In Streamlit Cloud dashboard:
-- Go to Settings → Secrets
-- Add any API keys or configuration
-
 ## 📈 Performance
 
 - **Training Time**: ~2-3 minutes (5 epochs)
